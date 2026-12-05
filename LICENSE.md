@@ -1,3 +1,5 @@
+Required Notice: Copyright 2026 malethenko (https://github.com/malethenko/PLANIFIER_APPS)
+
 # PolyForm Noncommercial License 1.0.0
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
